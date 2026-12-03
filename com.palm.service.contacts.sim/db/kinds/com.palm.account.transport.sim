@@ -1,0 +1,16 @@
+{ 
+	"id": "com.palm.account.transport.sim:1", 
+	"owner": "com.palm.service.contacts.sim",
+	"sync": true,
+	"indexes": [{ 
+			"name": "accountId", 
+			"props": [{ "name": "accountId" }] 
+		}, { 
+			"name": "imsi", 
+			"props": [{ "name": "imsi" }] 
+		}, {
+			"name": "simInserted",
+			"props": [{ "name": "simInserted" }]
+		}
+	] 
+}
