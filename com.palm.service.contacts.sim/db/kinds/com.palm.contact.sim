@@ -1,0 +1,22 @@
+{
+	"id": "com.palm.contact.sim:1",
+	"owner": "com.palm.service.contacts.sim",
+	"sync": true,
+	"indexes": [{
+		"name": "accountIdNSimIndex",
+		"props": [{
+			"name": "accountId"
+		},
+		{
+			"name": "simIndex"
+		}]
+	},
+	{
+		"name": "rev_incDel",
+		"props": [{
+			"name": "_rev"
+		}],
+		"incDel": true
+	}],
+	"extends": ["com.palm.contact:1"]
+}

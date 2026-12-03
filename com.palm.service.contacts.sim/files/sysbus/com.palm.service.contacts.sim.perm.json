@@ -1,0 +1,12 @@
+{
+	"com.palm.service.contacts.sim": [
+		"accountsservice.management",
+		"accountsservice.operation",
+		"activity.operation",
+		"contactssimservice.management",
+		"contactssimservice.operation",
+		"database.operation",
+		"systemsettings.query",
+		"telephony.management"
+	]
+}

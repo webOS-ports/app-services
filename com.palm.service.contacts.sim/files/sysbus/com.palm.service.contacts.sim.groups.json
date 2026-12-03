@@ -1,0 +1,5 @@
+{
+	"allowedNames": ["com.palm.service.contacts.sim"],
+	"contactssimservice.management": ["dev"],
+	"contactssimservice.operation": ["dev"]
+}

@@ -1,0 +1,22 @@
+{
+	"activity": {
+		"type": { "persist": true },
+		"name": "simSubscribe",
+		"description": "This is the activity for subscribing to sim changes",
+		"trigger": {
+			"method": "palm://com.palm.telephony/simbookStatusQuery",
+			"params": {
+				"subscribe": true 
+			},
+			"compare" : { "key" : "_rev", "value" : -1 }
+		},
+		"callback": {
+			"method": "palm://com.palm.service.contacts.sim/simStatusChanged",
+			"params": {
+				"revChangedStart": -1
+			}
+		}
+	},
+	"start": true,
+	"replace": false
+}
